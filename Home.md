@@ -2,7 +2,7 @@
 
 ## Tutorials
 
-[Space model and generators](https://colab.research.google.com/drive/1OK0qq-aiqZcDZEUOR4Us-QJibQSTIDH9?usp=sharing)
+1. [Space model and generators](https://colab.research.google.com/drive/1OK0qq-aiqZcDZEUOR4Us-QJibQSTIDH9?usp=sharing)
 
 ## Developer documentation
 
