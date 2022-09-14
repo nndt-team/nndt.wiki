@@ -27,8 +27,8 @@ Figure 1. The software architecture. Stars mark files that is not implemented in
  - **NN** is a neural network.
  - **SDF** is a signed distance function.
  - **SDT** is a signed distance tensor. Wikipedia and some articles name this as signed distance function field (SDFF). We name this SDT to avoid double FF on the end and to clearly diverge function `F(x,y,z,t)=f` from the discrete 3D array `f[i_x, i_y, i_z, i_t] = f`.
- - **PS**, **ps** is a physical space. Physical space present all values in real physical units without scaling or normalization.
- - **NS** is a normalized space.  **NOTE, this is the really bad naming.**
+ - **PS**, **ps** is a physical space. Physical space present all values in real physical units without scaling or normalization. Correctness of objects in PS is not automatically protected in the space model. Only, the input file correctness keeps this.
+ - **NS** is a normalized space. All objects here is normalized for boost NN performance. `Representers` of space model keep NS in consistency when load data.  **NOTE, this is the really bad naming.**
  - [UNFINISHED]
 
 ## Preliminary demos
