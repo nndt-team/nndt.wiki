@@ -22,6 +22,11 @@ Figure 1. The software architecture. Stars mark files that is not implemented in
 - **generators** is an out-of-the-box data generators for NN training
 - **layers** is classes inherited from haiku.Modules. That class include new layers and 
 
+## Glossary
+
+ - **NN** is a neural network
+ - **SDF** is a signed distance function
+ - **SDT** is a signed distance tensor. Wikipedia and some articles name this as signed distance function field (SDFF). We name this SDT to avoid double FF on the end and to clearly diverge function `F(x,y,z,t)=f` from the discrete 3D array `f[i_x, i_y, i_z, i_t] = f`
 
 ## Preliminary demos
 ![sdf_shape_interpolation](https://github.com/KonstantinUshenin/nndt/blob/main/images/sdf_multiple_files.png?raw=true)
