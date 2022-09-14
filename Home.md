@@ -17,16 +17,19 @@ The basic code are based on Vladislav Dordiuk research notebooks, that were reev
 ![sdf_shape_interpolation](https://github.com/KonstantinUshenin/nndt/blob/main/images/architecture.png?raw=true)
 Figure 1. The software architecture. Stars mark files that is not implemented in v0.0.0.
 
-
-- **space_model** is the 3D scene representation. It keep data consistency and provide function to access to data.
-- **generators** is an out-of-the-box data generators for NN training
-- **layers** is classes inherited from haiku.Modules. That class include new layers and 
+- **space_model** include classes and functions for the 3D scene representation. These keep data consistency and provide function to access to data.
+- **generators** include out-of-the-box data generators for NN training.
+- **layers** include classes that are inherited from haiku.Modules.
+- [UNFINISHED]
 
 ## Glossary
 
- - **NN** is a neural network
- - **SDF** is a signed distance function
- - **SDT** is a signed distance tensor. Wikipedia and some articles name this as signed distance function field (SDFF). We name this SDT to avoid double FF on the end and to clearly diverge function `F(x,y,z,t)=f` from the discrete 3D array `f[i_x, i_y, i_z, i_t] = f`
+ - **NN** is a neural network.
+ - **SDF** is a signed distance function.
+ - **SDT** is a signed distance tensor. Wikipedia and some articles name this as signed distance function field (SDFF). We name this SDT to avoid double FF on the end and to clearly diverge function `F(x,y,z,t)=f` from the discrete 3D array `f[i_x, i_y, i_z, i_t] = f`.
+ - **PS**, **ps** is a physical space. Physical space present all values in real physical units without scaling or normalization.
+ - **NS** is a normalized space.  **NOTE, this is the really bad naming.**
+ - [UNFINISHED]
 
 ## Preliminary demos
 ![sdf_shape_interpolation](https://github.com/KonstantinUshenin/nndt/blob/main/images/sdf_multiple_files.png?raw=true)
