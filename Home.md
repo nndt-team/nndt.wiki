@@ -3,6 +3,7 @@
 ## Tutorials
 
 1. [Space model and generators](https://colab.research.google.com/drive/1OK0qq-aiqZcDZEUOR4Us-QJibQSTIDH9?usp=sharing)
+2. [Trainable tasks](https://colab.research.google.com/drive/1mmemJpGzM6e_BC37WlCt9CtgX7WNXNkz?usp=sharing)
 
 ## Developer documentation
 
