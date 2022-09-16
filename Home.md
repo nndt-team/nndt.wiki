@@ -16,21 +16,34 @@ The basic code are based on Vladislav Dordiuk research notebooks, that were reev
 
 ## Software architecture
 ![sdf_shape_interpolation](https://github.com/KonstantinUshenin/nndt/blob/main/images/architecture.png?raw=true)
-Figure 1. The software architecture. Stars mark files that is not implemented in v0.0.0.
+Figure 1. The software architecture. Stars mark files that is not implemented in v0.0.1.
 
+External dependencies:
+ - **anytree** help to implement tree based data structures
+ - **vtk** is a most popular library for scientific and medical visualization of 3D and 2D objects
+ - **haiku** and **jax** are libraries for the deep learning from Google DeepMind
+ - **matplotlib** is a data visualization library
+
+Building blocks:
 - **space_model** include classes and functions for the 3D scene representation. These keep data consistency and provide function to access to data.
-- **generators** include out-of-the-box data generators for NN training.
-- **layers** include classes that are inherited from haiku.Modules.
-- [UNFINISHED]
+- **generators** include out-of-the-box data generators for NN training
+- **layers** include classes that are inherited from haiku.Modules
+- **trainable_task** include wrappers over Haiku transfformations. It joins together NN hyperparameters, data tensors and functions
+- **visualization** and **controllers** are lightweight NN training frameworks with data visualization capabilities
+- **baselines** is baseline solvers for certain type of data
+
+End-user code:
+- **demos_notebooks** is a collection of jupyter/collab tutorials
+- **demos_preliminary** and **demos** are long training tasks
+- **bash_tools** are command line tools for nndt
 
 ## Glossary
 
  - **NN** is a neural network.
  - **SDF** is a signed distance function.
  - **SDT** is a signed distance tensor. Wikipedia and some articles name this as signed distance function field (SDFF). We name this SDT to avoid double FF on the end and to clearly diverge function `F(x,y,z,t)=f` from the discrete 3D array `f[i_x, i_y, i_z, i_t] = f`.
- - **PS**, **ps** is a physical space. Physical space present all values in real physical units without scaling or normalization. Correctness of objects in PS is not automatically protected in the space model. Only, the input file correctness keeps this.
- - **NS** is a normalized space. All objects here is normalized for boost NN performance. `Representers` of space model keep NS in consistency when load data.  **NOTE, this is the really bad naming.**
- - [UNFINISHED]
+ - **PS**(**ps**) is a physical space. Physical space present all values in real physical units without scaling or normalization. Correctness of objects in PS is not automatically protected in the space model. Only, the input file correctness keeps this.
+ - **NS** is a normalized space. All objects here is normalized for boost NN performance. `Representers` of space model keep NS in consistency when load data.
 
 ## Preliminary demos
 ![sdf_shape_interpolation](https://github.com/KonstantinUshenin/nndt/blob/main/images/sdf_multiple_files.png?raw=true)
