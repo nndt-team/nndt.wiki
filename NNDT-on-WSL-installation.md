@@ -1,4 +1,4 @@
-# NNDT WSL installation
+# NNDT on WSL installation
 
 Content:
 
@@ -70,6 +70,7 @@ Ubuntu version: ubuntu2004
 5. `sudo apt-get update`
 
 cuDNN version: 8.6.0.* 
+
 CUDA version: cuda11.8
 
 6. `sudo apt-get install libcudnn8=8.6.0.*-1+cuda11.8`
