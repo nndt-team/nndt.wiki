@@ -1,4 +1,4 @@
-# NNDT on WSL installation
+# NNDT installation on Windows with WSL
 
 Content:
 
