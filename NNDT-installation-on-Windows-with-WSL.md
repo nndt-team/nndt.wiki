@@ -28,6 +28,8 @@ IV. [Run tests](#iv-run-tests)
 
 In Windows cmd, assuming that WSL enabled in Windows. If not, use [this guide](https://learn.microsoft.com/en-us/windows/wsl/install)
 
+You may skip that step if "Ubuntu" distribution is already installed on your WSL and already set default.
+
 1. `wsl --install -d Ubuntu`
 2. `wsl -s Ubuntu`
 
