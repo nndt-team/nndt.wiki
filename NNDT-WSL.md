@@ -1,26 +1,26 @@
 # NNDT on Windows with WSL
 
-I. [Requirements](#i-requirements)
+[Requirements](#requirements)
 
-II. [Basic installation](#ii-basic-installation)
+[Basic installation](#basic-installation)
 
   1. [Ubuntu installation](#1-ubuntu-installation)
   2. [Python requirements.txt installation](#2-python-requirementstxt-installation)
 
-III. [Installation of GPU version (optional)](#iii-installation-of-gpu-version-optional)
+[Installation of GPU version (optional)](#installation-of-gpu-version-optional)
   
   3. [CUDA installation](#3-cuda-installation)
   4. [cuDNN installation](#4-cudnn-installation)
   5. [Jax GPU installation](#5-jax-gpu-installation)
 
-IV. [Check with tests](#iv-check-with-tests)
+[Check with tests](#check-with-tests)
 
-## I. Requirements
+## Requirements
 
 * Windows 10 version 2004 and higher (Build 19041 and higher) or Windows 11 for WSL. [Source](https://learn.microsoft.com/en-us/windows/wsl/install)
 * Windows 11 or Windows 10, version 21H2 for GPU version. [Source](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl)
 
-## II. Basic installation
+## Basic installation
 
 ### 1. Ubuntu installation
 
@@ -44,7 +44,7 @@ ERROR: importlib-resources 5.10.0 has requirement zipp>=3.1.0; python_version < 
 
 5. `pip install --upgrade zipp`
 
-## III. Installation of GPU version (optional)
+## Installation of GPU version (optional)
 
 ### 3. CUDA installation
 
@@ -79,7 +79,7 @@ ERROR: importlib-resources 5.10.0 has requirement zipp>=3.1.0; python_version < 
 1. `pip install --upgrade pip`
 2. `pip install --upgrade "jax[cuda]" -f https://storage.googleapis.com/jax-releases/jax_cuda_releases.html`
 
-## IV. Check with tests
+## Check with tests
 
 1. `python3 -m unittest discover tests`
 * Result should be "OK" for all tests completed successfully
